@@ -80,6 +80,15 @@ Al finalizar con `BUILD SUCCESS`, podrás revisar el desglose exacto línea por 
 
 ---
 
+## Documentación de la API (Swagger UI) 📖
+
+La documentación interactiva de los endpoints (OpenAPI) está disponible una vez que el servidor se encuentre en ejecución. 
+
+- **Swagger UI:** [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)
+- **JSON de la API (v3):** [http://localhost:8080/v3/api-docs](http://localhost:8080/v3/api-docs)
+
+---
+
 ## Endpoints Principales y Ejemplos de Uso 🌐
 
 A continuación, se presentan algunos ejemplos de peticiones HTTP para interactuar con la API RESTful. La URL base por defecto es `http://localhost:8080`.
